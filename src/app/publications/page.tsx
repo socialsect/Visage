@@ -67,7 +67,7 @@ export default async function PublicationsPage() {
               {posts.map((post) => (
                 <Link
                   key={post.slug}
-                  href={`/publications/${post.slug}`}
+                  href={`/${post.slug}`}
                   className="group"
                 >
                   <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-warm-200">

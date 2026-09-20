@@ -20,9 +20,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/laboratory",
     "/aesthetic-doctor-dubai",
     "/publications",
-    "/publications/botox-everything-you-need-to-know",
-    "/publications/skincare-routine-dubai-climate",
-    "/publications/when-to-see-general-practitioner",
+    "/botox-everything-you-need-to-know",
+    "/skincare-routine-dubai-climate",
+    "/when-to-see-general-practitioner",
     "/contact",
   ];
 
