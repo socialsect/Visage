@@ -73,8 +73,6 @@ const offerCategories: OfferCategory[] = [
       { treatment: "Profhilo", price: 750, description: "Injectable hyaluronic acid for deep hydration and skin laxity" },
       { treatment: "Sculptra — Per 5ml", price: 750, unit: "/5ml", description: "Biostimulatory filler for collagen regeneration" },
       { treatment: "Jalupro", price: 850, description: "Amino acid skin booster for rejuvenation" },
-      { treatment: "Salmon DNA Mesotherapy", price: 1099, description: "PDRN therapy for skin repair and glow" },
-      { treatment: "Salmon DNA with Dermapen", price: 850, description: "Microneedling combined with salmon DNA serum" },
       { treatment: "Dermapen", price: 250, description: "Collagen induction therapy for texture and scarring" },
       { treatment: "Mesotherapy Face", price: 350, description: "Vitamin and nutrient cocktails for skin rejuvenation" },
     ],
@@ -94,32 +92,7 @@ const offerCategories: OfferCategory[] = [
       { treatment: "PRP Hair", price: 300, description: "Platelet-rich plasma for hair restoration and growth" },
     ],
   },
-  {
-    name: "Body",
-    label: "Body Treatments",
-    icon: (
-      <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
-      </svg>
-    ),
-    items: [
-      { treatment: "Fat Melting — Per 3ml", price: 300, unit: "/3ml", description: "Targeted injectable fat reduction for small areas" },
-      { treatment: "Slim Queen Fat Melting — Per 10ml", price: 999, unit: "/10ml", description: "Extended fat dissolving for larger treatment areas" },
-    ],
-  },
-  {
-    name: "IV",
-    label: "IV Drip Therapy",
-    icon: (
-      <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" />
-      </svg>
-    ),
-    items: [
-      { treatment: "IV Drip for Glowing Skin", price: 350, description: "Vitamin and antioxidant drip for radiance" },
-      { treatment: "IV Iron Sucrose Drip", price: 999, description: "Iron supplementation for anaemia treatment" },
-    ],
-  },
+
   {
     name: "Procedures",
     label: "Minor Procedures",

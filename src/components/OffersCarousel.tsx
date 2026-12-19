@@ -10,7 +10,6 @@ const featuredOffers = [
   { treatment: "Profhilo", price: 750, category: "Skin Treatments", badge: "Trending" },
   { treatment: "Nose Filler", price: 600, category: "Fillers", badge: null },
   { treatment: "PRP Hair", price: 300, category: "PRP / PRF", badge: null },
-  { treatment: "Fat Melting 3ml", price: 300, category: "Body Treatments", badge: "New" },
   { treatment: "Dermapen", price: 250, category: "Skin Treatments", badge: null },
 ];
 
