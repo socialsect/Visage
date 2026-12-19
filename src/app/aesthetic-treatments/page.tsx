@@ -14,7 +14,6 @@ const aesthetic = [
   { title: "PRP", desc: "Uses your own blood plasma to trigger the skin's natural repair process and encourage fresh collagen production.", href: "/prp-treatment-dubai" },
   { title: "PRF", desc: "A next-generation platelet therapy offering a slower, sustained release of growth factors for longer-lasting renewal.", href: "/prf-treatment-dubai" },
   { title: "Threads", desc: "Lifts and tightens sagging skin using dissolvable threads — a needle-based alternative to surgical facelifting.", href: "/thread-lift-dubai" },
-  { title: "Fat Melting", desc: "Breaks down stubborn, diet-resistant fat pockets with targeted injectables, no incisions or downtime required.", href: "/fat-melting-treatment-dubai" },
   { title: "Skin Boosters", desc: "Deep hydrating injectables that restore skin elasticity and give a lasting, healthy glow from within.", href: "/skin-boosters-dubai" },
   { title: "Minor Aesthetic Procedures", desc: "Quick in-clinic removal of moles, skin tags and warts, handled with the same clinical care as any other procedure.", href: "/minor-aesthetic-procedures-dubai" },
 ];

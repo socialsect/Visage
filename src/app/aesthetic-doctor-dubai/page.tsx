@@ -91,7 +91,7 @@ export default function DoctorPage() {
                   </div>
                   <div>
                     <p className="text-[14px] font-medium text-ink">Aesthetic Medicine</p>
-                    <p className="mt-1 text-[13px] text-warm-600">Botox, dermal fillers, skin rejuvenation, PRP, PRF, thread lifts, fat melting, skin boosters, and minor aesthetic procedures.</p>
+                    <p className="mt-1 text-[13px] text-warm-600">Botox, dermal fillers, skin rejuvenation, PRP, PRF, thread lifts, skin boosters, and minor aesthetic procedures.</p>
                   </div>
                 </div>
               </div>

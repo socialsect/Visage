@@ -8,7 +8,6 @@ const footerLinks = {
     { href: "/skin-rejuvenation-dubai", label: "Skin Rejuvenation" },
     { href: "/prp-treatment-dubai", label: "PRP" },
     { href: "/thread-lift-dubai", label: "Thread Lift" },
-    { href: "/fat-melting-treatment-dubai", label: "Fat Melting" },
     { href: "/skin-boosters-dubai", label: "Skin Boosters" },
   ],
   medical: [

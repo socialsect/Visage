@@ -17,7 +17,6 @@ const navLinks = [
       { href: "/prp-treatment-dubai", label: "PRP" },
       { href: "/prf-treatment-dubai", label: "PRF" },
       { href: "/thread-lift-dubai", label: "Thread Lift" },
-      { href: "/fat-melting-treatment-dubai", label: "Fat Melting" },
       { href: "/skin-boosters-dubai", label: "Skin Boosters" },
       { href: "/minor-aesthetic-procedures-dubai", label: "Minor Procedures" },
     ],

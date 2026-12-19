@@ -13,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/prp-treatment-dubai",
     "/prf-treatment-dubai",
     "/thread-lift-dubai",
-    "/fat-melting-treatment-dubai",
     "/skin-boosters-dubai",
     "/minor-aesthetic-procedures-dubai",
     "/offers",

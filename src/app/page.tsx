@@ -19,7 +19,6 @@ const featuredTreatments = [
   { title: "Dermal Fillers", description: "Restore volume, contour the face, and address static wrinkles with precision injectable treatments.", href: "/dermal-fillers-dubai", linkText: "dermal fillers Dubai", icon: "/clear.svg" },
   { title: "Skin Rejuvenation", description: "Chemical peels, microneedling, PRP and mesotherapy to improve skin quality and resilience.", href: "/skin-rejuvenation-dubai", linkText: "skin rejuvenation Dubai", icon: "/face-care.svg" },
   { title: "Threads", description: "Non-surgical lift and skin tightening using dissolvable PDO thread technology.", href: "/thread-lift-dubai", linkText: "PDO thread lift Dubai", icon: "/mesotherapy.svg" },
-  { title: "Fat Melting", description: "Targeted injectable treatment for localised fat reduction without surgery.", href: "/fat-melting-treatment-dubai", linkText: "fat melting treatment Dubai", icon: "/slim-body.svg" },
   { title: "Regenerative Medicine", description: "PRP, PRF, and biostimulators supporting the skin's natural renewal process.", href: "/prp-treatment-dubai", linkText: "PRP treatment Dubai", icon: "/medication-bottle.svg" },
 ];
 
